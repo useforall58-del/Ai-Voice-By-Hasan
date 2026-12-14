@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "Studio-grade text-to-speech workspace for converting text documents and scripts into natural-sounding audio files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
